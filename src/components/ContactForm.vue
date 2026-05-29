@@ -1,13 +1,13 @@
 <template>
   <form @submit.prevent="handleSubmit" class="space-y-6">
     <div>
-      <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+      <label for="name" class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-2">Full Name</label>
       <input
         id="name"
         v-model="form.name"
         type="text"
         required
-        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+        class="w-full px-4 py-3 border border-slate-200 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand bg-white text-slate-900 text-sm transition-colors"
         placeholder="Your name"
       />
     </div>
@@ -19,7 +19,7 @@
         v-model="form.email"
         type="email"
         required
-        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+        class="w-full px-4 py-3 border border-slate-200 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand bg-white text-slate-900 text-sm transition-colors"
         placeholder="your.email@example.com"
       />
     </div>
@@ -30,8 +30,8 @@
         id="phone"
         v-model="form.phone"
         type="tel"
-        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
-        placeholder="0708 565 732"
+        class="w-full px-4 py-3 border border-slate-200 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand bg-white text-slate-900 text-sm transition-colors"
+        placeholder="0700 000 000"
       />
     </div>
 
@@ -42,7 +42,7 @@
         v-model="form.subject"
         type="text"
         required
-        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent"
+        class="w-full px-4 py-3 border border-slate-200 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand bg-white text-slate-900 text-sm transition-colors"
         placeholder="What is this regarding?"
       />
     </div>
@@ -54,7 +54,7 @@
         v-model="form.message"
         required
         rows="5"
-        class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-brand focus:border-transparent resize-none"
+        class="w-full px-4 py-3 border border-slate-200 focus:border-brand focus:outline-none focus:ring-1 focus:ring-brand bg-white text-slate-900 text-sm transition-colors resize-none"
         placeholder="Tell us about your project or inquiry..."
       ></textarea>
     </div>
@@ -62,7 +62,7 @@
     <button
       type="submit"
       :disabled="isSubmitting"
-      class="w-full h-12 px-6 rounded-lg bg-gradient-to-r from-[#f97316] via-[#fb923c] to-[#fdba74] text-white font-semibold text-base shadow-lg hover:shadow-xl hover:from-[#ea580c] hover:via-[#f97316] hover:to-[#fb923c] transform hover:scale-[1.02] transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 disabled:hover:shadow-lg flex items-center justify-center gap-2"
+      class="w-full h-12 px-6 bg-brand text-slate-900 font-bold text-sm uppercase tracking-wider hover:bg-brand-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
     >
       <svg v-if="!isSubmitting" xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />

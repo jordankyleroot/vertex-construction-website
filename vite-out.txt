@@ -9,3 +9,24 @@ Re-optimizing dependencies because vite config has changed
 Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
   npx update-browserslist-db@latest
   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+[2m3:24:46 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ServiceCard.vue, /src/styles.css[22m
+[2m3:24:52 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Home.vue, /src/styles.css[22m
+[2m3:25:13 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Home.vue, /src/styles.css[22m
+[2m3:25:28 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Services.vue, /src/styles.css[22m
+[2m3:25:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Services.vue, /src/styles.css[22m
+[2m3:25:51 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/About.vue, /src/styles.css[22m
+[2m3:26:19 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/About.vue, /src/styles.css[22m
+[2m3:36:59 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mindex.html[22m
+[2m3:37:23 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Navbar.vue, /src/styles.css[22m
+[2m3:37:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Hero.vue, /src/styles.css[22m
+[2m3:38:12 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Footer.vue, /src/styles.css[22m
+[2m3:39:19 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Home.vue, /src/styles.css[22m
+[2m3:40:14 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/About.vue, /src/styles.css[22m
+[2m3:41:03 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Services.vue, /src/styles.css[22m
+[2m3:41:36 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/Contact.vue, /src/styles.css[22m
+[2m3:42:26 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/PropertyList.vue, /src/styles.css[22m
+[2m3:42:31 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ContactForm.vue, /src/styles.css[22m
+[2m3:42:38 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ContactForm.vue, /src/styles.css[22m
+[2m3:42:44 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ContactForm.vue, /src/styles.css[22m
+[2m3:42:49 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ContactForm.vue, /src/styles.css[22m
+[2m3:42:53 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ContactForm.vue, /src/styles.css[22m
